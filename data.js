@@ -55,10 +55,10 @@ window.BUTTONS = [
     }
   },
   {
-    x: 87.2, y: 56.7,
+    x: 87.2, y: 56.7, // Movimientos
     label: "+",
-    href: "https://wilvar88.github.io/SIR-2/",
-    target: "blank",
+    href: "https://wilvar88.github.io/SIR-Cuentas-Movimientos/",
+    target: "self",
     // Si quieres totalmente transparente, puedes usar la variante 'transparent'
     // (ojo: pone background transparente con !important)
     variant: "transparent",
@@ -68,6 +68,28 @@ window.BUTTONS = [
       bgOpacity: 0,
       textColor: "#ffffff36",
       width: 40,
+      height: 28,
+      fontSize: 12,
+      fontWeight: 600,
+      radius: 200,
+      shadow: false,           // sin sombra
+      borderColor: "transparent"
+    }
+  },
+{
+    x: 8.5, y: 58.4, // Perfiles
+    label: "+",
+    href: "https://wilvar88.github.io/SIR-Gesti-n-ABT-Perfiles/",
+    target: "self",
+    // Si quieres totalmente transparente, puedes usar la variante 'transparent'
+    // (ojo: pone background transparente con !important)
+    variant: "transparent",
+    style: {
+      // Como usamos la variante 'transparent', NO pongas bg aquí.
+      bg: "#ffffff",
+      bgOpacity: 0,
+      textColor: "#ffffff36",
+      width: 50,
       height: 28,
       fontSize: 12,
       fontWeight: 600,
